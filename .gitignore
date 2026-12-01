@@ -1,0 +1,39 @@
+# Android Studio and machine-local configuration
+/.idea/
+*.iml
+/local.properties
+/.DS_Store
+Thumbs.db
+
+# Gradle, Kotlin, and generated Android output
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Temporary files and unrelated archives
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+*.zip
+
+# Signing material and local secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+keystore.properties
+signing.properties
+secrets.properties
+credentials.properties
+google-services.json

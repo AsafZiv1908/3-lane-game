@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Assignment1</string>
+    <string name="move_left">←</string>
+    <string name="move_right">→</string>
+    <string name="toast_hit">התנגשות!\nנשארו %1$d חיים</string>
+    <string name="toast_restart">נגמרו החיים!\nמתחילים משחק חדש</string>
+
+
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_margin">8dp</dimen>
+    <dimen name="lane_gap">0dp</dimen>
+    <dimen name="heart_dimens">60dp</dimen>
+    <dimen name="game_button_size">88dp</dimen>
+    <dimen name="game_button_radius">44dp</dimen>
+    <dimen name="game_arrow_size">48dp</dimen>
+    <dimen name="game_outer_margin">28dp</dimen>
+    <dimen name="hearts_spacing">8dp</dimen>
+</resources>

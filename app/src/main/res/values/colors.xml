@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="game_background">#FAFAFA</color>
+    <color name="road_color">#EAEDF1</color>
+    <color name="lane_color">#FAFAFA</color>
+    <color name="game_button">#D81B60</color>
+
+
+</resources>
